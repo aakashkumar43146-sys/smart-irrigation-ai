@@ -1,0 +1,6 @@
+{
+  "name": "Smart Irrigation AI",
+  "description": "Bilingual (English & Hindi) AI-powered irrigation advisory and water-saving dashboard for Indian farmers using Gemini AI.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
